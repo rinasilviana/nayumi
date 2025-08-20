@@ -1,18 +1,15 @@
-<?php include '/config.php'; ?>
-<h2>Tambah Produk</h2>
-<form action="simpan-produk.php" method="POST" enctype="multipart/form-data">
-  <label>Nama Produk:</label><br>
-  <input type="text" name="nama" required><br><br>
-
-  <label>Harga (Rp):</label><br><?php
+<?php
 session_start();
-include 'config.php'; // pastikan path ini benar (tidak pakai / di awal kecuali file di root server)
+include 'config.php'; // pastikan path sesuai
 
 // Cek apakah user login dan role-nya admin
-if (!isset($_SESSION['role']) || $_SESSION['role'] !== 'admin') {
-    echo "<script>alert('Akses ditolak. Halaman hanya untuk admin.'); window.location.href='index.php';</script>";
+session_start();
+
+if (!isset($_SESSION['username']) || $_SESSION['role'] !== 'admin') {
+    echo "<script>alert('Akses ditolak'); window.location.href='index.php';</script>";
     exit;
 }
+
 ?>
 
 <!DOCTYPE html>
