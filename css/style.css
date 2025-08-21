@@ -797,3 +797,170 @@ footer .credit {
     max-width: 100%;
   }
 }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.navbar-logo {
+  font-size: 24px;
+  font-weight: 600;
+  color: #fff;
+  text-decoration: none;
+}
+
+.navbar-logo span {
+  color: #00c896;
+}
+
+.navbar-nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #ccc;
+  transition: color 0.3s;
+}
+
+.navbar-nav a:hover {
+  color: #00c896;
+}
+
+.produk-form {
+  padding: 50px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-container {
+  background-color: #fff;
+  padding: 40px;
+  border-radius: 10px;
+  max-width: 600px;
+  width: 100%;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+.form-container h2 span {
+  color: #00c896;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.input-group input[type="text"],
+.input-group input[type="number"],
+.input-group input[type="file"],
+.input-group textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: border-color 0.3s;
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+  border-color: #00c896;
+  outline: none;
+}
+
+.input-group textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background-color: #00c896;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: #00b386;
+}
+.produk-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.produk-table th,
+.produk-table td {
+  padding: 12px;
+  border-bottom: 1px solid #ccc;
+  text-align: left;
+}
+
+.btn-edit,
+.btn-delete {
+  padding: 6px 12px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 14px;
+  margin-right: 5px;
+}
+
+.btn-edit {
+  background-color: #ffcc00;
+  color: #333;
+}
+
+.btn-delete {
+  background-color: #e74c3c;
+  color: #fff;
+}
+.btn-edit,
+.btn-delete {
+  padding: 6px 10px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 14px;
+  margin-right: 5px;
+}
+
+.btn-edit {
+  background-color: #f1c40f;
+  color: #fff;
+}
+
+.btn-delete {
+  background-color: #e74c3c;
+  color: #fff;
+}
+
+.produk-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.produk-table th,
+.produk-table td {
+  padding: 12px;
+  border-bottom: 1px solid #ccc;
+  text-align: left;
+}
